@@ -1,0 +1,16 @@
+# Large files — host the demo video on YouTube/Bilibili instead
+video.mp4
+
+# Redundant archive
+milestone2.zip
+
+# Presentation script (not relevant to code reviewers)
+milestone2.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
