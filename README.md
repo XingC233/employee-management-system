@@ -68,7 +68,7 @@ The schema is normalized to **Third Normal Form (3NF)**. Six tables:
    $password = "your_db_password";
    ```
 
-4. Place the project folder in your web server's root directory (`htdocs` / `www`) and open `http://localhost/milestone2/` in a browser.
+4. Place the project folder in your web server's root directory (`htdocs` / `www`) and open `http://localhost/<folder-name>/` in a browser (e.g. `http://localhost/employee-management-system/`).
 
 ## Login
 
@@ -148,7 +148,7 @@ Only employees with executive positions (CEO, COO, CFO, CTO, CMO, PA) can access
    $password = "your_db_password";
    ```
 
-4. 将项目文件夹放入服务器根目录（`htdocs` / `www`），在浏览器中打开 `http://localhost/milestone2/`
+4. 将项目文件夹放入服务器根目录（`htdocs` / `www`），在浏览器中打开 `http://localhost/<文件夹名>/`（例如 `http://localhost/employee-management-system/`）
 
 ## 登录说明
 
